@@ -1,0 +1,1 @@
+© Copyright Concatenados - 2022. Todos los derechos reservados.
