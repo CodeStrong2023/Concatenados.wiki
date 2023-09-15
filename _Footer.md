@@ -1,1 +1,1 @@
-© Copyright Concatenados - 2022. Todos los derechos reservados.
+© Copyright Concatenados - 2023. Todos los derechos reservados.
